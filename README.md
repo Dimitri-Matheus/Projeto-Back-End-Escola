@@ -12,7 +12,7 @@ O projeto é organizado em dois domínios independentes, cada um com sua própri
 ## Tecnologias
 
 - Java 21
-- Spring Boot 4.1.2
+- Spring Boot 4.1.3
 - Spring Web MVC (API REST)
 - Spring Data JPA / Hibernate
 - Bean Validation
